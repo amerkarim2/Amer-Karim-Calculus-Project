@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-calculus-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Calculus from function to decision: derivative, tangent, turning points and optimisation, by Amer Karim",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node test.js && node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
