@@ -4,7 +4,7 @@ The calculus the student actually has to decide with: differentiate a function,
 draw the tangent, find the turning points, and answer the optimisation question
 the problem is really asking. The page is in Arabic, like the book.
 
-Live page: <https://amerkarim114-hab.github.io/Amer-Karim-Calculus-Project/>
+Live page: <https://amerkarim2.github.io/Amer-Karim-Calculus-Project/>
 
 ## What it does
 
@@ -33,7 +33,7 @@ Both suites run in CI on Node 18, 20 and 22.
 ## Run it
 
 ```sh
-git clone https://github.com/amerkarim114-hab/Amer-Karim-Calculus-Project.git
+git clone https://github.com/amerkarim2/Amer-Karim-Calculus-Project.git
 cd Amer-Karim-Calculus-Project
 node test.js       # the original smoke test
 node --test        # 14 test groups
